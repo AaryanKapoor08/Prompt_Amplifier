@@ -1,0 +1,10 @@
+{
+  "name": "prompt-amplifier-monorepo",
+  "private": true,
+  "scripts": {
+    "dev:extension": "cd extension && pnpm dev",
+    "dev:backend": "cd backend && pnpm dev",
+    "build:extension": "cd extension && pnpm build",
+    "build:backend": "cd backend && pnpm build"
+  }
+}

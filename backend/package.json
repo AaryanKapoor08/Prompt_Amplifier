@@ -1,0 +1,23 @@
+{
+  "name": "prompt-amplifier-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.81.1",
+    "@upstash/redis": "^1.35.6",
+    "next": "^16.0.3",
+    "openai": "^6.9.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "stripe": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.5",
+    "typescript": "^5.9.3"
+  }
+}
